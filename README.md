@@ -1,4 +1,10 @@
-## moin
+# moin
+
+I'm Jayo, I like programming mods for games and sometimes even make games.
+
+## Links
+[Steam Workshop (The Binding of Isaac)](https://steamcommunity.com/id/Jayo567/myworkshopfiles/?appid=250900&sort=score&browsefilter=myfiles&view=imagewall)
+[Roblox](https://www.roblox.com/users/96674068/profile)
 
 <!--
 **Jayo567/Jayo567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
