@@ -4,6 +4,8 @@ I'm Jayo, I like programming mods for games and sometimes even make games.
 
 ## Links
 
+Here's my work outside of github:
+
 [Steam Workshop (The Binding of Isaac)](https://steamcommunity.com/id/Jayo567/myworkshopfiles/?appid=250900&sort=score&browsefilter=myfiles&view=imagewall)
 
 [Roblox](https://www.roblox.com/users/96674068/profile)
